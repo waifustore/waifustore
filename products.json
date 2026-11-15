@@ -32146,5 +32146,185 @@
         ],
         "img_src": "photos/Shichijou_Reika_4.webp",
         "caption": "Shichijou Reika 4"
+    },
+    {
+        "id": "3151",
+        "label": "Ariel_6",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Ariel_6.webp",
+        "caption": "Ariel 6"
+    },
+    {
+        "id": "3152",
+        "label": "Emma_Frost_6",
+        "price": 30,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Emma_Frost_6.webp",
+        "caption": "Emma Frost 6"
+    },
+    {
+        "id": "3153",
+        "label": "Halloween_2026",
+        "price": 35,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Halloween_2026.webp",
+        "caption": "Halloween 2026"
+    },
+    {
+        "id": "3154",
+        "label": "Kaguya_Kuroinu",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Kaguya_Kuroinu.webp",
+        "caption": "Kaguya Kuroinu"
+    },
+    {
+        "id": "3155",
+        "label": "Laura_Bodewig_2",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Laura_Bodewig_2.webp",
+        "caption": "Laura Bodewig 2"
+    },
+    {
+        "id": "3156",
+        "label": "Leina_Vance_Queens_Blade",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Leina_Vance_Queens_Blade.webp",
+        "caption": "Leina Vance Queens Blade"
+    },
+    {
+        "id": "3157",
+        "label": "Levy_x_Natsu",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Levy_x_Natsu.webp",
+        "caption": "Levy x Natsu"
+    },
+    {
+        "id": "3158",
+        "label": "Lucy_Heartfilia_7",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Lucy_Heartfilia_7.webp",
+        "caption": "Lucy Heartfilia 7"
+    },
+    {
+        "id": "3159",
+        "label": "Lucy_Heartfilia_8",
+        "price": 35,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Lucy_Heartfilia_8.webp",
+        "caption": "Lucy Heartfilia 8"
+    },
+    {
+        "id": "3160",
+        "label": "Lucy_Heartfilia_9",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Lucy_Heartfilia_9.webp",
+        "caption": "Lucy Heartfilia 9"
+    },
+    {
+        "id": "3161",
+        "label": "Luna_Wright_1",
+        "price": 15,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Luna_Wright_1.webp",
+        "caption": "Luna Wright 1"
+    },
+    {
+        "id": "3162",
+        "label": "Mai_Dragon_Ball",
+        "price": 10,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Mai_Dragon_Ball.webp",
+        "caption": "Mai Dragon Ball"
+    },
+    {
+        "id": "3163",
+        "label": "Mai_Valentine_3",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Mai_Valentine_3.webp",
+        "caption": "Mai Valentine 3"
+    },
+    {
+        "id": "3164",
+        "label": "Maika_Kamimura",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Maika_Kamimura.webp",
+        "caption": "Maika Kamimura"
+    },
+    {
+        "id": "3165",
+        "label": "Maika_Kamimura_2",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Maika_Kamimura_2.webp",
+        "caption": "Maika Kamimura 2"
+    },
+    {
+        "id": "3166",
+        "label": "Maki_Oze_Cow",
+        "price": 15,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Maki_Oze_Cow.webp",
+        "caption": "Maki Oze Cow"
+    },
+    {
+        "id": "3167",
+        "label": "Makima_21",
+        "price": 20,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Makima_21.webp",
+        "caption": "Makima 21"
+    },
+    {
+        "id": "3168",
+        "label": "Marge_Simpson_5",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Marge_Simpson_5.webp",
+        "caption": "Marge Simpson 5"
+    },
+    {
+        "id": "3169",
+        "label": "Mei_Mei_5",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Mei_Mei_5.webp",
+        "caption": "Mei Mei 5"
+    },
+    {
+        "id": "3170",
+        "label": "Ninja_Art_8",
+        "price": 40,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Ninja_Art_8.webp",
+        "caption": "Ninja Art 8"
     }
 ]
