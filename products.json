@@ -32734,6 +32734,15 @@
         ],
         "img_src": "photos/Zero_Two_6.webp",
         "caption": "Zero Two 6"
+    },
+    {
+        "id": "5555",
+        "label": "FRIEREN_PATREON",
+        "price": 1,
+        "anime": "games",
+        "tags": ["animation"],
+        "img_src": "photos/animation_FRIEREN_PATREON.png",
+        "caption": "FRIEREN_PATREON"
     }
 
 ]
