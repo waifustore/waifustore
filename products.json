@@ -32737,12 +32737,12 @@
     },
     {
         "id": "5555",
-        "label": "FRIEREN_PATREON",
+        "label": "frieren_patreon",
         "price": 1,
         "anime": "games",
         "tags": ["animation"],
         "img_src": "photos/animation_FRIEREN_PATREON.png",
-        "caption": "FRIEREN_PATREON"
+        "caption": "frieren_patreon"
     }
 
 ]
