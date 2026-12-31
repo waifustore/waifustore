@@ -6549,7 +6549,7 @@
         "tags": [
             "random"
         ],
-        "anime": "all",
+        "anime": "frieren",
         "img_src": "photos/Frieren.webp",
         "caption": "Frieren"
     },
@@ -10505,7 +10505,7 @@
         "tags": [
             "random"
         ],
-        "anime": "all",
+        "anime": "frieren",
         "img_src": "photos/Frieren_2.webp",
         "caption": "Frieren 2"
     },
@@ -12059,7 +12059,7 @@
         "tags": [
             "random"
         ],
-        "anime": "all",
+        "anime": "frieren",
         "img_src": "photos/Frieren_3.webp",
         "caption": "Frieren 3"
     },
@@ -14821,7 +14821,7 @@
         "tags": [
             "random"
         ],
-        "anime": "all",
+        "anime": "frieren",
         "img_src": "photos/Frieren_4.webp",
         "caption": "Frieren 4"
     },
@@ -14832,7 +14832,7 @@
         "tags": [
             "random"
         ],
-        "anime": "all",
+        "anime": "frieren",
         "img_src": "photos/Frieren_5.webp",
         "caption": "Frieren 5"
     },
@@ -20858,7 +20858,7 @@
         "tags": [
             "random"
         ],
-        "anime": "all",
+        "anime": "frieren",
         "img_src": "photos/Laufen_Frieren.webp",
         "caption": "Laufen Frieren"
     },
@@ -21263,7 +21263,7 @@
         "tags": [
             "random"
         ],
-        "anime": "all",
+        "anime": "frieren",
         "img_src": "photos/Frieren_6.webp",
         "caption": "Frieren 6"
     },
@@ -21274,7 +21274,7 @@
         "tags": [
             "random"
         ],
-        "anime": "all",
+        "anime": "frieren",
         "img_src": "photos/Frieren_7.webp",
         "caption": "Frieren 7"
     },
@@ -25884,7 +25884,7 @@
         "id": "2520",
         "label": "Aura_The_Guillotine_Frieren",
         "price": 30,
-        "anime": "all",
+        "anime": "frieren",
         "tags": [
             "random"
         ],
@@ -26514,7 +26514,7 @@
         "id": "2582",
         "label": "Frieren_8",
         "price": 50,
-        "anime": "random",
+        "anime": "frieren",
         "tags": [],
         "img_src": "photos/Frieren_8.webp",
         "caption": "Frieren 8"
@@ -27671,7 +27671,7 @@
         "id": "2701",
         "label": "Laufen_Frieren_2",
         "price": 35,
-        "anime": "all",
+        "anime": "frieren",
         "tags": [
             "random"
         ],
@@ -29710,7 +29710,7 @@
         "id": "2904",
         "label": "Laufen_Frieren_3",
         "price": 10,
-        "anime": "all",
+        "anime": "frieren",
         "tags": [
             "randoms"
         ],
@@ -31421,7 +31421,7 @@
         "id": "3077",
         "label": "Frieren_Comix_Art",
         "price": 5,
-        "anime": "random",
+        "anime": "frieren",
         "tags": [],
         "img_src": "photos/Frieren_Comix_Art.webp",
         "caption": "Frieren Comix Art"
@@ -33064,6 +33064,458 @@
         ],
         "img_src": "photos/Melina_Riding.mp4",
         "caption": "Melina Riding"
+    },
+    {
+        "id": "3241",
+        "label": "Bonney_x_Blackbeard",
+        "price": 25,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Bonney_x_Blackbeard.webp",
+        "caption": "Bonney x Blackbeard"
+    },
+    {
+        "id": "3242",
+        "label": "Bonney_x_Straw_Hats",
+        "price": 35,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Bonney_x_Straw_Hats.webp",
+        "caption": "Bonney x Straw Hats"
+    },
+    {
+        "id": "3243",
+        "label": "Chacha_Akaza",
+        "price": 10,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Chacha_Akaza.webp",
+        "caption": "Chacha Akaza"
+    },
+    {
+        "id": "3244",
+        "label": "Chi_Chi_2",
+        "price": 25,
+        "anime": "dragonball",
+        "tags": [],
+        "img_src": "photos/Chi_Chi_2.webp",
+        "caption": "Chi Chi 2"
+    },
+    {
+        "id": "3245",
+        "label": "Christmas_2026",
+        "price": 40,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Christmas_2026.webp",
+        "caption": "Christmas 2026"
+    },
+    {
+        "id": "3246",
+        "label": "Diane_x_Elizabeth",
+        "price": 10,
+        "anime": "sds",
+        "tags": [],
+        "img_src": "photos/Diane_x_Elizabeth.webp",
+        "caption": "Diane x Elizabeth"
+    },
+    {
+        "id": "3247",
+        "label": "Dr_Arinsu",
+        "price": 10,
+        "anime": "dragonball",
+        "tags": [],
+        "img_src": "photos/Dr_Arinsu.webp",
+        "caption": "Dr Arinsu"
+    },
+    {
+        "id": "3248",
+        "label": "Frieren_x_Ubel",
+        "price": 15,
+        "anime": "frieren",
+        "tags": [],
+        "img_src": "photos/Frieren_x_Ubel.webp",
+        "caption": "Frieren x Ubel"
+    },
+    {
+        "id": "3249",
+        "label": "Ganyu_Office_Lady",
+        "price": 15,
+        "anime": "genshinimpact",
+        "tags": [],
+        "img_src": "photos/Ganyu_Office_Lady.webp",
+        "caption": "Ganyu Office Lady"
+    },
+    {
+        "id": "3250",
+        "label": "Gunko",
+        "price": 50,
+        "anime": "onepiece",
+        "tags": [
+            "legs"
+        ],
+        "img_src": "photos/Gunko.webp",
+        "caption": "Gunko"
+    },
+    {
+        "id": "3251",
+        "label": "Hagakure_Toru",
+        "price": 15,
+        "anime": "myheroacademia",
+        "tags": [],
+        "img_src": "photos/Hagakure_Toru.webp",
+        "caption": "Hagakure Toru"
+    },
+    {
+        "id": "3252",
+        "label": "Hancock_x_Luffy",
+        "price": 25,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Hancock_x_Luffy.webp",
+        "caption": "Hancock x Luffy"
+    },
+    {
+        "id": "3253",
+        "label": "Hayase_Nagatoro_3",
+        "price": 50,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Hayase_Nagatoro_3.webp",
+        "caption": "Hayase Nagatoro 3"
+    },
+    {
+        "id": "3254",
+        "label": "Hiyori_Kouzuki",
+        "price": 15,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Hiyori_Kouzuki.webp",
+        "caption": "Hiyori Kouzuki"
+    },
+    {
+        "id": "3255",
+        "label": "Ino_x_Kakuzu",
+        "price": 20,
+        "anime": "naruto",
+        "tags": [],
+        "img_src": "photos/Ino_x_Kakuzu.webp",
+        "caption": "Ino x Kakuzu"
+    },
+    {
+        "id": "3256",
+        "label": "Jewelry_Bonney_3",
+        "price": 25,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Jewelry_Bonney_3.webp",
+        "caption": "Jewelry Bonney 3"
+    },
+    {
+        "id": "3257",
+        "label": "Junko_x_Aoi_x_Makoto",
+        "price": 25,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Junko_x_Aoi_x_Makoto.webp",
+        "caption": "Junko x Aoi x Makoto"
+    },
+    {
+        "id": "3258",
+        "label": "Kalifa_x_Zoro",
+        "price": 15,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Kalifa_x_Zoro.webp",
+        "caption": "Kalifa x Zoro"
+    },
+    {
+        "id": "3259",
+        "label": "Kallen_1",
+        "price": 20,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Kallen_1.webp",
+        "caption": "Kallen 1"
+    },
+    {
+        "id": "3260",
+        "label": "Lilith_x_York",
+        "price": 15,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Lilith_x_York.webp",
+        "caption": "Lilith x York"
+    },
+    {
+        "id": "3261",
+        "label": "Lucy_x_Rebecca_x_David",
+        "price": 25,
+        "anime": "cyberpunk",
+        "tags": [],
+        "img_src": "photos/Lucy_x_Rebecca_x_David.webp",
+        "caption": "Lucy x Rebecca x David"
+    },
+    {
+        "id": "3262",
+        "label": "Maid_Makima",
+        "price": 50,
+        "anime": "chainsawman",
+        "tags": [],
+        "img_src": "photos/Maid_Makima.webp",
+        "caption": "Maid Makima"
+    },
+    {
+        "id": "3263",
+        "label": "Makima_x_Reze",
+        "price": 15,
+        "anime": "chainsawman",
+        "tags": [],
+        "img_src": "photos/Makima_x_Reze.webp",
+        "caption": "Makima x Reze"
+    },
+    {
+        "id": "3264",
+        "label": "Mikasa_x_BBC_1",
+        "price": 15,
+        "anime": "titanattack",
+        "tags": [],
+        "img_src": "photos/Mikasa_x_BBC_1.webp",
+        "caption": "Mikasa x BBC 1"
+    },
+    {
+        "id": "3265",
+        "label": "Mina_Ashido",
+        "price": 15,
+        "anime": "myheroacademia",
+        "tags": [],
+        "img_src": "photos/Mina_Ashido.webp",
+        "caption": "Mina Ashido"
+    },
+    {
+        "id": "3266",
+        "label": "Mt_lady_x_Endeavor",
+        "price": 10,
+        "anime": "myheroacademia",
+        "tags": [],
+        "img_src": "photos/Mt_lady_x_Endeavor.webp",
+        "caption": "Mt lady x Endeavor"
+    },
+    {
+        "id": "3267",
+        "label": "Nagatoro_cheerleader",
+        "price": 15,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Nagatoro_cheerleader.webp",
+        "caption": "Nagatoro cheerleader"
+    },
+    {
+        "id": "3268",
+        "label": "Nami_AnalFun",
+        "price": 15,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Nami_AnalFun.webp",
+        "caption": "Nami AnalFun"
+    },
+    {
+        "id": "3269",
+        "label": "Nami_Elbaf",
+        "price": 50,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Nami_Elbaf.webp",
+        "caption": "Nami Elbaf"
+    },
+    {
+        "id": "3270",
+        "label": "Nami_Robin_x_Celestial",
+        "price": 40,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Nami_Robin_x_Celestial.webp",
+        "caption": "Nami Robin x Celestial"
+    },
+    {
+        "id": "3271",
+        "label": "Nami_x_Vivi",
+        "price": 25,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Nami_x_Vivi.webp",
+        "caption": "Nami x Vivi"
+    },
+    {
+        "id": "3272",
+        "label": "Naruto_x_Hinata",
+        "price": 25,
+        "anime": "naruto",
+        "tags": [],
+        "img_src": "photos/Naruto_x_Hinata.webp",
+        "caption": "Naruto x Hinata"
+    },
+    {
+        "id": "3273",
+        "label": "Naruto_x_Tsunade_x_Mei_Terumi",
+        "price": 25,
+        "anime": "naruto",
+        "tags": [],
+        "img_src": "photos/Naruto_x_Tsunade_x_Mei_Terumi.webp",
+        "caption": "Naruto x Tsunade x Mei Terumi"
+    },
+    {
+        "id": "3274",
+        "label": "Nelliel_9",
+        "price": 15,
+        "anime": "bleach",
+        "tags": [],
+        "img_src": "photos/Nelliel_9.webp",
+        "caption": "Nelliel 9"
+    },
+    {
+        "id": "3275",
+        "label": "Nico_Robin_Elbaph",
+        "price": 30,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Nico_Robin_Elbaph.webp",
+        "caption": "Nico Robin Elbaph"
+    },
+    {
+        "id": "3276",
+        "label": "Noelle_Silva_7",
+        "price": 15,
+        "anime": "blackclover",
+        "tags": [],
+        "img_src": "photos/Noelle_Silva_7.webp",
+        "caption": "Noelle Silva 7"
+    },
+    {
+        "id": "3277",
+        "label": "Perona_Thriller_Bark",
+        "price": 35,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Perona_Thriller_Bark.webp",
+        "caption": "Perona Thriller Bark"
+    },
+    {
+        "id": "3278",
+        "label": "Rangiku_x_Toshiro",
+        "price": 20,
+        "anime": "bleach",
+        "tags": [],
+        "img_src": "photos/Rangiku_x_Toshiro.webp",
+        "caption": "Rangiku x Toshiro"
+    },
+    {
+        "id": "3279",
+        "label": "Rangiku_x_Yoruichi_x_Hitsugaya",
+        "price": 20,
+        "anime": "bleach",
+        "tags": [],
+        "img_src": "photos/Rangiku_x_Yoruichi_x_Hitsugaya.webp",
+        "caption": "Rangiku x Yoruichi x Hitsugaya"
+    },
+    {
+        "id": "3280",
+        "label": "Reina_Tekken",
+        "price": 50,
+        "anime": "games",
+        "tags": [],
+        "img_src": "photos/Reina_Tekken.webp",
+        "caption": "Reina Tekken"
+    },
+    {
+        "id": "3281",
+        "label": "Reze_x_Denji_Pool",
+        "price": 15,
+        "anime": "chainsawman",
+        "tags": [],
+        "img_src": "photos/Reze_x_Denji_Pool.webp",
+        "caption": "Reze x Denji Pool"
+    },
+    {
+        "id": "3282",
+        "label": "Robin_Glory_Wall",
+        "price": 15,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Robin_Glory_Wall.webp",
+        "caption": "Robin Glory Wall"
+    },
+    {
+        "id": "3283",
+        "label": "Saeko_Busujima_9",
+        "price": 15,
+        "anime": "dxd",
+        "tags": [],
+        "img_src": "photos/Saeko_Busujima_9.webp",
+        "caption": "Saeko Busujima 9"
+    },
+    {
+        "id": "3284",
+        "label": "Ulti_Luffy",
+        "price": 15,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Ulti_Luffy.webp",
+        "caption": "Ulti Luffy"
+    },
+    {
+        "id": "3285",
+        "label": "Uzaki_Tsuki_1",
+        "price": 15,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Uzaki_Tsuki_1.webp",
+        "caption": "Uzaki Tsuki 1"
+    },
+    {
+        "id": "3286",
+        "label": "Viola_x_Robin",
+        "price": 25,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Viola_x_Robin.webp",
+        "caption": "Viola x Robin"
+    },
+    {
+        "id": "3287",
+        "label": "Vivi_x_Rebecca",
+        "price": 15,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Vivi_x_Rebecca.webp",
+        "caption": "Vivi x Rebecca"
+    },
+    {
+        "id": "3288",
+        "label": "Yamato_1",
+        "price": 15,
+        "anime": "onepiece",
+        "tags": [],
+        "img_src": "photos/Yamato_1.webp",
+        "caption": "Yamato 1"
+    },
+    {
+        "id": "3289",
+        "label": "Yoko_Littner_4",
+        "price": 20,
+        "anime": "all",
+        "tags": [],
+        "img_src": "photos/Yoko_Littner_4.webp",
+        "caption": "Yoko Littner 4"
+    },
+    {
+        "id": "3290",
+        "label": "Yor_Forger_11",
+        "price": 50,
+        "anime": "spyfam",
+        "tags": [],
+        "img_src": "photos/Yor_Forger_11.webp",
+        "caption": "Yor Forger 11"
     }
 
 ]
